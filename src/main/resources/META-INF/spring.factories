@@ -1,0 +1,2 @@
+org.springframework.r2dbc.core.binding.BindMarkersFactoryResolver$BindMarkerFactoryProvider=io.gitee.n__n.sqlite.spring.data.r2dbc.support.SqliteBindMarkersFactoryProvider
+org.springframework.data.r2dbc.dialect.DialectResolver$R2dbcDialectProvider=io.gitee.n__n.sqlite.spring.data.r2dbc.support.SqliteR2dbcDialectProvider
