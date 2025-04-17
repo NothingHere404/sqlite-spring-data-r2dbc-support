@@ -13,7 +13,7 @@
 
     <groupId>io.gitee.n__n</groupId>
     <artifactId>sqlite-spring-data-r2dbc-support</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
 
     <properties>
         <java.version>21</java.version>
@@ -38,6 +38,11 @@
         <dependency>
             <groupId>org.springframework.data</groupId>
             <artifactId>spring-data-r2dbc</artifactId>
+            <scope>compile</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-autoconfigure</artifactId>
             <scope>compile</scope>
         </dependency>
     </dependencies>
