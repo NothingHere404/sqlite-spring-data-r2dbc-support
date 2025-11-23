@@ -3,13 +3,13 @@ package io.gitee.n__n.sqlite.spring.data.r2dbc.support;
 import io.r2dbc.spi.*;
 import io.r2dbc.spi.Readable;
 import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
 import org.springframework.data.convert.CustomConversions;
 import org.springframework.data.mapping.context.MappingContext;
 import org.springframework.data.r2dbc.convert.MappingR2dbcConverter;
 import org.springframework.data.relational.core.mapping.RelationalPersistentEntity;
 import org.springframework.data.relational.core.mapping.RelationalPersistentProperty;
 import org.springframework.data.relational.domain.RowDocument;
-import org.springframework.lang.Nullable;
 
 /**
  * <br>
